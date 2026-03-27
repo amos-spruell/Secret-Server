@@ -1,2 +1,2 @@
 # Secret-Server
-The purpose of this repo for Secret Server customization, housing ad-hoc Configurations, Functionality, &amp; Scripts.
+The purpose of this repo is for Secret Server customization, Ad-hoc Configurations, Functionality, &amp; Scripts.
